@@ -1,0 +1,55 @@
+# See https://aka.ms/dotnet-gitignore for more information.
+
+# Build Folders
+bin/
+obj/
+
+# Visual Studio files
+*.user
+*.suo
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+
+# Logs
+*.log
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Visual Studio 2015 cache/options directory
+.vs/
+
+# ReSharper files
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# DotNetWatch
+.dotnetwatch
+
+# JetBrains Rider
+.idea/
+
+# User-specific files
+*.rsuser
+*.[Cc]ache
+
+# macOS
+._*
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Mono auto generated files
+mono_crash.*
